@@ -23,7 +23,7 @@ jsonschema==2.6.0
 jupyter==1.0.0
 jupyter-client==5.2.2
 jupyter-console==5.2.0
-jupyter-core==4.4.0
+jupyter-core==4.11.2
 jupyterlab==0.31.12
 jupyterlab-launcher==0.10.5
 line-profiler==2.1.2
